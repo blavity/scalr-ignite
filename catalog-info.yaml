@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: scalr-ignite
+  description: "Sierra-Cedar's quick start for Scalr"
+  annotations:
+    github.com/project-slug: blavity/scalr-ignite
+spec:
+  type: infra
+  lifecycle: production
+  owner: engineering
